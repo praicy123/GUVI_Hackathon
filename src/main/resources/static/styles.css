@@ -1,0 +1,134 @@
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card {
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    border: none;
+    border-radius: 0.5rem;
+}
+
+.expired-row {
+    background-color: #f8d7da !important;
+    color: #721c24 !important;
+}
+
+.expired-row td {
+    color: #721c24 !important;
+}
+
+.btn-sm {
+    margin: 0 2px;
+}
+
+.table th {
+    background-color: #e9ecef;
+    font-weight: 600;
+    border-top: none;
+}
+
+.form-label {
+    font-weight: 500;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.table-responsive {
+    border-radius: 0.5rem;
+    overflow: hidden;
+}
+
+.btn-primary {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+}
+
+.btn-primary:hover {
+    background-color: #0b5ed7;
+    border-color: #0a58ca;
+}
+
+.btn-warning {
+    background-color: #ffc107;
+    border-color: #ffc107;
+    color: #212529;
+}
+
+.btn-warning:hover {
+    background-color: #ffca2c;
+    border-color: #ffc720;
+    color: #212529;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    border-color: #dc3545;
+}
+
+.btn-danger:hover {
+    background-color: #bb2d3b;
+    border-color: #b02a37;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+    .container {
+        padding: 1rem;
+    }
+
+    .card-header h5 {
+        font-size: 1.1rem;
+    }
+
+    .table-responsive {
+        font-size: 0.875rem;
+    }
+
+    .btn-sm {
+        padding: 0.25rem 0.5rem;
+        font-size: 0.75rem;
+    }
+
+    .form-control, .form-select {
+        font-size: 0.875rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .row > div {
+        margin-bottom: 1rem;
+    }
+
+    .table-responsive {
+        font-size: 0.75rem;
+    }
+
+    .d-flex {
+        flex-direction: column;
+    }
+
+    .d-flex > div {
+        margin-bottom: 0.5rem;
+    }
+}
+
+/* Loading spinner */
+.spinner-border {
+    width: 2rem;
+    height: 2rem;
+}
+
+/* Alert positioning for mobile */
+@media (max-width: 576px) {
+    .alert {
+        position: fixed !important;
+        top: 10px !important;
+        left: 10px !important;
+        right: 10px !important;
+        min-width: auto !important;
+        z-index: 9999;
+    }
+}
